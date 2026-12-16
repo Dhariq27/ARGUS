@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "backend",
+      "runtimeExecutable": "C:\\Users\\RADHAKRISHNAN\\Downloads\\claimshield-nexus\\claimshield-nexus\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--app-dir", "C:\\Users\\RADHAKRISHNAN\\Downloads\\claimshield-nexus\\claimshield-nexus\\backend", "--port", "8000"],
+      "port": 8000
+    },
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "C:\\Users\\RADHAKRISHNAN\\Downloads\\claimshield-nexus\\claimshield-nexus\\frontend", "run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "investigator",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "C:\\Users\\RADHAKRISHNAN\\Downloads\\claimshield-nexus\\claimshield-nexus\\investigator", "run", "dev"],
+      "port": 5174
+    },
+    {
+      "name": "investigator-pwa-preview",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "C:\\Users\\RADHAKRISHNAN\\Downloads\\claimshield-nexus\\claimshield-nexus\\investigator", "run", "preview"],
+      "port": 4174
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+facility_id,name,facility_type,location,ownership_group
+F001,Southton Clinic #001,Clinic,L01,OG20
+F002,Southstead Clinic #002,Clinic,L02,OG21
+F003,Pineton Clinic #003,Clinic,L03,OG04
+F004,Maplewood Clinic #004,Clinic,L04,OG09
+F005,Cedarmere Clinic #005,Clinic,L05,OG08
+F006,Lakeridge Clinic #006,Clinic,L06,OG20
+F007,Willowbury Clinic #007,Clinic,L07,OG22
+F008,Pinevale Clinic #008,Clinic,L08,OG22
+F009,Oakton Clinic #009,Clinic,L09,OG29
+F010,Meridian Specialty Clinic #010,Clinic,L05,OG31
+F011,Meridian Rehab Center #011,Rehabilitation Center,L06,OG31
+F012,Stonevale Clinic #012,Clinic,L12,OG04
+F013,Lakefield Clinic #013,Clinic,L13,OG19
+F014,Ashstead Clinic #014,Clinic,L14,OG28
+F015,Elmstead Clinic #015,Clinic,L15,OG30
+F016,Portbury Clinic #016,Clinic,L16,OG07
+F017,Upperstead Clinic #017,Clinic,L17,OG08
+F018,Maplehaven Clinic #018,Clinic,L18,OG02
+F019,Lakestead Clinic #019,Clinic,L19,OG05
+F020,Keystone Home Supply #020,DME Warehouse,L22,OG32
+F021,Portstead Clinic #021,Clinic,L21,OG17
+F022,Ashmere Clinic #022,Clinic,L22,OG12
+F023,Cedarford Clinic #023,Clinic,L23,OG10
+F024,Riverridge Clinic #024,Clinic,L24,OG25
+F025,Northridge Clinic #025,Clinic,L25,OG14
+F026,Stoneford Clinic #026,Clinic,L26,OG25
+F027,Glenton Clinic #027,Clinic,L27,OG29
+F028,Newbrook Clinic #028,Clinic,L28,OG10
+F029,Cedarstead Clinic #029,Clinic,L29,OG07
+F030,Stonecrest Clinic #030,Clinic,L30,OG29
+F031,Lakewood Clinic #031,Clinic,L31,OG20
+F032,Oakmere Clinic #032,Clinic,L32,OG09
+F033,Newfield Clinic #033,Clinic,L33,OG19
+F034,Cedarmoor Clinic #034,Clinic,L34,OG16
+F035,Cedarwood Clinic #035,Clinic,L35,OG28
+F036,Portdale Clinic #036,Clinic,L36,OG08
+F037,Pineford Clinic #037,Clinic,L37,OG30
+F038,Lakebury Clinic #038,Clinic,L38,OG29
+F039,Oakwood Clinic #039,Clinic,L39,OG06
+F040,Southmere Clinic #040,Clinic,L40,OG05
+F041,Cedarhaven Clinic #041,Clinic,L41,OG16
+F042,Oakbrook Clinic #042,Clinic,L42,OG02
+F043,Cedarbrook Clinic #043,Clinic,L43,OG09
+F044,Portvale Clinic #044,Clinic,L44,OG14
+F045,Westmoor Clinic #045,Clinic,L45,OG30
+F046,Southfield Clinic #046,Clinic,L46,OG30
+F047,Portmoor Clinic #047,Clinic,L47,OG05
+F048,Mapleford Clinic #048,Clinic,L48,OG27
+F049,Lowerhaven Clinic #049,Clinic,L49,OG03
+F050,Glenbrook Clinic #050,Clinic,L50,OG23
+F051,Southton Laboratory #051,Laboratory,L01,OG26
+F052,Southstead Home Health Agency #052,Home Health Agency,L02,OG27
+F053,Pineton Behavioral Health Center #053,Behavioral Health Center,L03,OG07
+F054,Maplewood Pharmacy #054,Pharmacy,L04,OG27
+F055,Cedarmere Hospital #055,Hospital,L05,OG04
+F056,Lakeridge Clinic #056,Clinic,L06,OG16
+F057,Willowbury Rehabilitation Center #057,Rehabilitation Center,L07,OG15
+F058,Pinevale Imaging Center #058,Imaging Center,L08,OG10
+F059,Oakton DME Warehouse #059,DME Warehouse,L09,OG01
+F060,Lakehaven Ambulance Base #060,Ambulance Base,L10,OG24
+F061,Stoneton Laboratory #061,Laboratory,L11,OG11
+F062,Stonevale Home Health Agency #062,Home Health Agency,L12,OG20
+F063,Lakefield Behavioral Health Center #063,Behavioral Health Center,L13,OG13
+F064,Ashstead Pharmacy #064,Pharmacy,L14,OG12
+F065,Elmstead Hospital #065,Hospital,L15,OG27
+F066,Portbury Clinic #066,Clinic,L16,OG03
+F067,Upperstead Rehabilitation Center #067,Rehabilitation Center,L17,OG23
+F068,Maplehaven Imaging Center #068,Imaging Center,L18,OG23
+F069,Lakestead DME Warehouse #069,DME Warehouse,L19,OG12
+F070,Glenport Ambulance Base #070,Ambulance Base,L20,OG08
+F071,Portstead Laboratory #071,Laboratory,L21,OG01
+F072,Ashmere Home Health Agency #072,Home Health Agency,L22,OG29
+F073,Cedarford Behavioral Health Center #073,Behavioral Health Center,L23,OG29
+F074,Riverridge Pharmacy #074,Pharmacy,L24,OG08
+F075,Northridge Hospital #075,Hospital,L25,OG01
+F076,Stoneford Clinic #076,Clinic,L26,OG04
+F077,Glenton Rehabilitation Center #077,Rehabilitation Center,L27,OG03
+F078,Newbrook Imaging Center #078,Imaging Center,L28,OG25
+F079,Cedarstead DME Warehouse #079,DME Warehouse,L29,OG27
+F080,Stonecrest Ambulance Base #080,Ambulance Base,L30,OG05
+F081,Lakewood Laboratory #081,Laboratory,L31,OG23
+F082,Oakmere Home Health Agency #082,Home Health Agency,L32,OG06
+F083,Newfield Behavioral Health Center #083,Behavioral Health Center,L33,OG12
+F084,Cedarmoor Pharmacy #084,Pharmacy,L34,OG18
+F085,Cedarwood Hospital #085,Hospital,L35,OG22
+F086,Portdale Clinic #086,Clinic,L36,OG27
+F087,Pineford Rehabilitation Center #087,Rehabilitation Center,L37,OG02
+F088,Lakebury Imaging Center #088,Imaging Center,L38,OG06
+F089,Oakwood DME Warehouse #089,DME Warehouse,L39,OG09
+F090,Southmere Ambulance Base #090,Ambulance Base,L40,OG10
+F091,Cedarhaven Laboratory #091,Laboratory,L41,OG30
+F092,Oakbrook Home Health Agency #092,Home Health Agency,L42,OG24
+F093,Cedarbrook Behavioral Health Center #093,Behavioral Health Center,L43,OG10
+F094,Portvale Pharmacy #094,Pharmacy,L44,OG30
+F095,Westmoor Hospital #095,Hospital,L45,OG15
+F096,Southfield Clinic #096,Clinic,L46,OG16
+F097,Portmoor Rehabilitation Center #097,Rehabilitation Center,L47,OG14
+F098,Mapleford Imaging Center #098,Imaging Center,L48,OG05
+F099,Lowerhaven DME Warehouse #099,DME Warehouse,L49,OG29
+F100,Glenbrook Ambulance Base #100,Ambulance Base,L50,OG01

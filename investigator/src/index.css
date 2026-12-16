@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Same ARGUS palette and type as the admin app, so both read as one product family. */
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ARGUS theme (same palette as the admin app): deep navy, petrol teal, warm ivory. */
+  --color-ink: #101d2c;          /* Deep Navy - header, headings, structure */
+  --color-ink-2: #1b2d42;
+  --color-steel: #176b68;        /* Petrol Teal - primary actions, selection, links */
+  --color-steel-dark: #11524f;   /* teal hover / pressed */
+  --color-steel-50: #e6f1f0;
+  --color-paper: #f5f3ed;        /* Warm Ivory - app background */
+  --color-rule: #e2e8e6;         /* Soft Mist - borders and dividers */
+  --color-text: #1e2936;
+  --color-muted: #5b6b7f;        /* Slate (slightly deepened for small text on ivory) */
+
+  --color-crit: #c24444;         /* Crimson - critical / high risk */
+  --color-crit-50: #fbeded;
+  --color-high: #b5571f;
+  --color-high-50: #fbf0e7;
+  --color-med: #94640f;          /* Muted Amber (deepened for text contrast) - warnings, pending */
+  --color-med-50: #fbf3e2;
+  --color-amber: #d69a36;        /* Muted Amber - accents, dots, borders */
+  --color-low: #31816b;          /* Success Green - verified, success */
+  --color-low-50: #e8f3ef;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+.num { font-variant-numeric: tabular-nums; }
+.id { font-family: var(--font-mono); font-size: 0.92em; letter-spacing: -0.01em; }
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: max(env(safe-area-inset-bottom), 0px); }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+:focus-visible { outline: 2px solid var(--color-steel); outline-offset: 2px; border-radius: 3px; }
+::selection { background: var(--color-steel-50); color: var(--color-ink); }
+
+/* Touch devices: comfortable tap targets for tabs and filter chips (layout unchanged on mouse/desktop). */
+@media (pointer: coarse) {
+  [role="tablist"] button, button[role="tab"] { min-height: 2.25rem; }
+}
+
+@keyframes rise { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
+.sheet { animation: rise 180ms cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

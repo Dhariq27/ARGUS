@@ -1,0 +1,25 @@
+investigation_id,case_id,provider_id,claim_id,opened_date,status,outcome,severity,investigator_notes
+INV-0001,HIST-2025-014,P0102,,2025-03-18,CLOSED,Potential FWA,HIGH,Synthetic record. Prior review of MRI ordering frequency found undocumented medical necessity; partial recoupment and provider education.
+INV-0002,HIST-2025-031,P0103,,2025-06-02,CLOSED,Insufficient evidence,LOW,Synthetic record. Tip regarding therapy session length; records request returned incomplete.
+INV-0003,HIST-2024-077,P0202,,2024-10-09,CLOSED,Potential FWA,HIGH,Synthetic record. Delivery confirmations missing for several hospital beds; recoupment requested.
+INV-0010,HIST-2025-010,P0224,,2025-05-22,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0011,HIST-2024-011,P0022,,2024-03-07,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0012,HIST-2024-012,P0481,,2024-01-24,CLOSED,Potential FWA,HIGH,Synthetic historical record. Outcome: potential fwa.
+INV-0013,HIST-2025-013,P0325,,2025-07-17,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0014,HIST-2024-014,P0007,,2024-12-03,CLOSED,Potential FWA,HIGH,Synthetic historical record. Outcome: potential fwa.
+INV-0015,HIST-2025-015,P0066,,2025-03-31,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0016,HIST-2025-016,P0399,,2025-02-26,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0017,HIST-2025-017,P0133,,2025-07-06,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0018,HIST-2025-018,P0258,,2025-05-25,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0019,HIST-2025-019,P0267,,2025-05-23,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0020,HIST-2025-020,P0307,,2025-02-19,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0021,HIST-2024-021,P0291,,2024-05-27,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0022,HIST-2025-022,P0050,,2025-04-20,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0023,HIST-2024-023,P0269,,2024-08-28,CLOSED,Education letter issued,MEDIUM,Synthetic historical record. Outcome: education letter issued.
+INV-0024,HIST-2024-024,P0289,,2024-11-19,CLOSED,Substantiated,HIGH,Synthetic historical record. Outcome: substantiated.
+INV-0025,HIST-2024-025,P0446,,2024-02-29,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0026,HIST-2025-026,P0090,,2025-01-07,CLOSED,No issue identified,LOW,Synthetic historical record. Outcome: no issue identified.
+INV-0027,HIST-2024-027,P0014,,2024-05-27,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0028,HIST-2023-028,P0228,,2023-09-17,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0029,HIST-2025-029,P0454,,2025-03-21,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.
+INV-0030,HIST-2024-030,P0065,,2024-03-31,CLOSED,Insufficient evidence,LOW,Synthetic historical record. Outcome: insufficient evidence.

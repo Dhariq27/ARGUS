@@ -1,0 +1,36 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      # The single database: Supabase PostgreSQL from DATABASE_URL in the project .env
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL (Supabase) in .env}
+      AUTO_LOAD_DEMO: ${AUTO_LOAD_DEMO:-false}
+      LLM_PROVIDER: ${LLM_PROVIDER:-anthropic}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-claude-sonnet-5-5}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      SIU_WEEKLY_CASE_CAPACITY: ${SIU_WEEKLY_CASE_CAPACITY:-15}
+      INVESTIGATOR_AUTH_SECRET: ${INVESTIGATOR_AUTH_SECRET:-}
+      INVESTIGATOR_DEMO_PASSWORD: ${INVESTIGATOR_DEMO_PASSWORD:-nexus-demo}
+      CORS_ORIGINS: http://localhost:3000,http://localhost:5173,http://localhost:3001,http://localhost:5174
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+
+  # Investigator PWA: a separate frontend on the same backend/database
+  investigator:
+    build:
+      context: ./investigator
+    depends_on:
+      - backend
+    ports:
+      - "3001:80"

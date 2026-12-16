@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ARGUS theme: deep navy structure, petrol-teal interaction, warm ivory canvas. */
+  --color-ink: #101d2c;          /* Deep Navy - navigation, headings, structure */
+  --color-ink-2: #1b2d42;
+  --color-steel: #176b68;        /* Petrol Teal - primary actions, selection, links */
+  --color-steel-dark: #11524f;   /* teal hover / pressed */
+  --color-steel-50: #e6f1f0;
+  --color-paper: #f5f3ed;        /* Warm Ivory - app background */
+  --color-rule: #e2e8e6;         /* Soft Mist - borders and dividers */
+  --color-text: #1e2936;
+  --color-muted: #5b6b7f;        /* Slate (slightly deepened for small text on ivory) */
+
+  --color-crit: #c24444;         /* Crimson - critical / high risk */
+  --color-crit-50: #fbeded;
+  --color-high: #b5571f;
+  --color-high-50: #fbf0e7;
+  --color-med: #94640f;          /* Muted Amber (deepened for text contrast) - warnings, pending */
+  --color-med-50: #fbf3e2;
+  --color-amber: #d69a36;        /* Muted Amber - accents, dots, borders */
+  --color-low: #31816b;          /* Success Green - verified, success */
+  --color-low-50: #e8f3ef;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.num { font-variant-numeric: tabular-nums; }
+.id { font-family: var(--font-mono); font-size: 0.92em; letter-spacing: -0.01em; }
+
+:focus-visible { outline: 2px solid var(--color-steel); outline-offset: 2px; border-radius: 3px; }
+::selection { background: var(--color-steel-50); color: var(--color-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Funnel bars on the dashboard: one orchestrated reveal on first load */
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.funnel-bar { transform-origin: left; animation: grow 700ms cubic-bezier(.2,.7,.2,1) both; }

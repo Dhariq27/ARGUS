@@ -1,4 +1,4 @@
-<p align="center">ARGUS – Healthcare Fraud Intelligence </p>
+## ARGUS – Healthcare Fraud Intelligence
 
 <p align="center">
   <strong>Turning Healthcare Claims into Explainable Fraud, Waste & Abuse Intelligence</strong>
